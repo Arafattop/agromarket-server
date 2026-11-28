@@ -1,3 +1,5 @@
+DROP TABLE IF EXISTS shop_order_items;
+DROP TABLE IF EXISTS shop_orders;
 -- Порядок DROP: сначала те, кто ссылается на других
 DROP TABLE IF EXISTS orders;
 DROP TABLE IF EXISTS products;
